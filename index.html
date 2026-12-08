@@ -14,7 +14,7 @@ video{width:100%;display:block;background:#000;border-radius:2px}
 .chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin-top:14px}.chip{background:var(--mist);padding:8px 12px;border-radius:2px;font-size:.88rem}
 .chip span{display:block;font:500 .7rem "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
 footer{color:var(--g600);font-size:.85rem;margin-top:40px}@media(max-width:860px){.shell{grid-template-columns:1fr}aside{position:static;height:auto}}</style></head><body><div class="shell">
-<aside><img src="assets/twco-inline-reversed.svg" alt="The Weather Company"><h1>Case studies</h1><a href="#isaias">Hurricane Isaias</a><a href="#ian">Hurricane Ian</a><a href="#apr20">US Frontal Storm System</a><a href="#snowjan">Northeast Winter Storm</a><a href="#eu-jan29">Atlantic Storm Comma</a><a href="#eu-dec10">Central Europe Rain and Snow</a><a href="#live1205">Central US Severe Weather</a></aside>
+<aside><img src="assets/twco-inline-reversed.svg" alt="The Weather Company"><h1>Case studies</h1><a href="#isaias">Hurricane Isaias</a><a href="#ian">Hurricane Ian</a><a href="#apr20">US Frontal Storm System</a><a href="#snowjan">Northeast Winter Storm</a><a href="#eu-jan29">Atlantic Storm Comma</a><a href="#eu-dec10">Central Europe Rain and Snow</a><a href="#live1205">Central US Severe Weather</a><a href="#xsec1205">Demonstrating the physical plausibility of GRAFITE</a></aside>
 <main><div class="lead"><h1>GRAFITE and GRAF, side by side</h1>
 <p>Supplement to the GRAFITE paper. Each loop shows GRAF (top row, the reference) and GRAFITE, the AI emulator of GRAF, from one initialization, with the same color scale in every panel.</p></div>
 <article id="isaias"><header><h2>Hurricane Isaias, Gulf coast, 9-10 Oct 2026</h2><p class="cap">GRAFITE places the hurricane, its wind maximum and its rain bands where GRAF does, over the Gulf of Mexico.</p></header>
@@ -40,5 +40,9 @@ footer{color:var(--g600);font-size:.85rem;margin-top:40px}@media(max-width:860px
 </article>
 <article id="live1205"><header><h2>Central US Severe Weather, 5 Dec 2026 (live ops run, 12 UTC)</h2><p class="cap">GRAFITE puts 29 of 62 storm reports within 20 km of 40+ dBZ echoes, against 18 for GRAF (MRMS: 62).</p></header>
 <video controls loop muted playsinline preload="metadata" src="media/live1205_3p.mp4"></video>
+</article>
+<article id="xsec1205"><header><h2>Demonstrating the physical plausibility of GRAFITE</h2><p class="cap">Each model on its own tracked storm. Top: zoomed composite reflectivity with the section line. Middle: updraft (reds), divergence (solid) and convergence (dashed) contours, cold pool in blue below 2 km. Bottom: reflectivity and 15-min rain along the line. At a 14-h lead time, exact correspondence is not expected; rather, the comparison shows that GRAFITE produces storm structure and evolution that are physically consistent with GRAF.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/xsec-20261205-12z.mp4"></video>
+<figure><img src="media/xsec-20261205-12z-summary.png" alt="GRAF and GRAFITE sections at +13 h with outflow aloft, low-level inflow and cold pool annotated" style="max-width:100%"><figcaption class="cap">At +13 h GRAFITE lifts air to the upper levels (divergence above the updraft), draws it in below (convergence), and builds a rain-cooled cold pool.</figcaption></figure>
 </article>
 <footer>Reflectivity: NWS color table. Precipitation and snowfall in inches per 15 min (snow at 10:1). MRMS composite reflectivity from NOAA; storm reports from SPC and NWS local storm reports.</footer></main></div></body></html>
