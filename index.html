@@ -1,0 +1,44 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRAFITE vs GRAF case studies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>:root{--navy:#001141;--blue:#0F62FE;--sky:#33B1FF;--teal:#9EF0F0;--mist:#EAF3FF;--surface:#F2F4F8;--g200:#C1C7CD;--g600:#4A5157;--g800:#343A3F}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 "IBM Plex Sans",Arial,sans-serif;color:var(--g800);background:var(--surface)}
+.shell{display:grid;grid-template-columns:260px 1fr;min-height:100vh}
+aside{background:var(--navy);color:#fff;padding:28px 22px;position:sticky;top:0;height:100vh;overflow:auto}
+aside img{width:170px;display:block;margin-bottom:34px}aside h1{font:600 15px/1.3 "IBM Plex Sans Condensed","IBM Plex Sans",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--teal);margin:0 0 14px}
+aside a{display:block;color:#fff;text-decoration:none;padding:7px 0 7px 12px;border-left:2px solid #1b3a8a;font-size:14px}aside a:hover{border-left-color:var(--sky);color:var(--sky)}
+main{padding:28px 3vw 40px;max-width:1240px}.lead h1{font:600 2.1rem/1.2 "IBM Plex Sans",sans-serif;color:var(--navy);margin:0 0 10px}.lead p{max-width:62ch;color:var(--g600)}
+article{background:#fff;border-radius:2px;border-top:4px solid var(--blue);margin:20px 0;padding:14px 16px 16px;box-shadow:0 1px 2px rgba(0,17,65,.12)}
+article h2{margin:0 0 4px;font:600 1.3rem/1.3 "IBM Plex Sans",sans-serif;color:var(--navy)}.cap{margin:0 0 14px;color:var(--g600)}
+video{width:100%;display:block;background:#000;border-radius:2px}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;margin-top:14px}.chip{background:var(--mist);padding:8px 12px;border-radius:2px;font-size:.88rem}
+.chip span{display:block;font:500 .7rem "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+footer{color:var(--g600);font-size:.85rem;margin-top:40px}@media(max-width:860px){.shell{grid-template-columns:1fr}aside{position:static;height:auto}}</style></head><body><div class="shell">
+<aside><img src="assets/twco-inline-reversed.svg" alt="The Weather Company"><h1>Case studies</h1><a href="#isaias">Hurricane Isaias</a><a href="#ian">Hurricane Ian</a><a href="#apr20">US Frontal Storm System</a><a href="#snowjan">Northeast Winter Storm</a><a href="#eu-jan29">Atlantic Storm Comma</a><a href="#eu-dec10">Central Europe Rain and Snow</a><a href="#live1205">Central US Severe Weather</a></aside>
+<main><div class="lead"><h1>GRAFITE and GRAF, side by side</h1>
+<p>Supplement to the GRAFITE paper. Each loop shows GRAF (top row, the reference) and GRAFITE, the AI emulator of GRAF, from one initialization, with the same color scale in every panel.</p></div>
+<article id="isaias"><header><h2>Hurricane Isaias, Gulf coast, 9-10 Oct 2026</h2><p class="cap">GRAFITE places the hurricane, its wind maximum and its rain bands where GRAF does, over the Gulf of Mexico.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/isaias.mp4"></video>
+</article>
+<article id="ian"><header><h2>Hurricane Ian, Florida, 28-29 Sep 2022</h2><p class="cap">GRAFITE reproduces the eye and the spiral rain bands through the Florida landfall (initialized 18Z 28 Sep; the 30 Sep Carolina landfall is outside this run).</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/ian.mp4"></video>
+</article>
+<article id="apr20"><header><h2>US Frontal Storm System, 20-21 Apr 2023 (full CONUS)</h2><p class="cap">GRAFITE reproduces the squall line along the cold front from Texas to the Great Lakes, with its position and sharp edge.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/apr20.mp4"></video>
+</article>
+<article id="apr20z"><header><h2>US Frontal Storm System, 20-21 Apr 2023 (zoomed on the squall line)</h2><p class="cap">Zoomed on the squall line: GRAFITE keeps the line's position, its sharp leading edge and the cells along it.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/apr20z.mp4"></video>
+</article>
+<article id="snowjan"><header><h2>Northeast Winter Storm, 29-30 Jan 2022</h2><p class="cap">GRAFITE reproduces the heavy snow band over New England in the same place as GRAF.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/snowjan.mp4"></video>
+</article>
+<article id="eu-jan29"><header><h2>Atlantic Storm Comma, 29-30 Jan 2022</h2><p class="cap">GRAFITE reproduces the comma-shaped precipitation band and the strong winds in the west of the domain.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/eu-jan29.mp4"></video>
+</article>
+<article id="eu-dec10"><header><h2>Central Europe Rain and Snow, 10-11 Dec 2022</h2><p class="cap">GRAFITE reproduces both precipitation areas, one over north-central Europe and one to the south.</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/eu-dec10.mp4"></video>
+</article>
+<article id="live1205"><header><h2>Central US Severe Weather, 5 Dec 2026 (live ops run, 12 UTC)</h2><p class="cap">GRAFITE puts 29 of 62 storm reports within 20 km of 40+ dBZ echoes, against 18 for GRAF (MRMS: 62).</p></header>
+<video controls loop muted playsinline preload="metadata" src="media/live1205_3p.mp4"></video>
+</article>
+<footer>Reflectivity: NWS color table. Precipitation and snowfall in inches per 15 min (snow at 10:1). MRMS composite reflectivity from NOAA; storm reports from SPC and NWS local storm reports.</footer></main></div></body></html>
